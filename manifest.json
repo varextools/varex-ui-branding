@@ -1,0 +1,28 @@
+{
+  "format": "Varex.BrandAssets/1",
+  "source": {
+    "path": "source.gif",
+    "bytes": 4845280,
+    "sha256": "0b736b06fb7dbc49fb1ee29d6127aa4e8cbb9d807147370fd1a39345ee0feaff"
+  },
+  "frameSize": [
+    120,
+    32
+  ],
+  "displaySize": [
+    120,
+    32
+  ],
+  "durationMs": 3820,
+  "sourceFrames": 114,
+  "uniqueFrames": 113,
+  "playbackAssets": [
+    {
+      "path": "atlas-native-120x32.png",
+      "bytes": 269692,
+      "sha256": "e926e11edefebfde730fbf9380aebc16054b12a0bf1f70489fe8bc3465fb6264",
+      "width": 992,
+      "height": 540
+    }
+  ]
+}
